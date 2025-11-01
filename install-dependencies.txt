@@ -1,0 +1,18 @@
+# Install these dependencies for missing features
+
+# For Bulk CSV Upload
+npm install papaparse
+npm install @types/papaparse --save-dev
+npm install xlsx
+
+# For Email Delivery
+npm install nodemailer
+npm install @types/nodemailer --save-dev
+
+# For PDF Generation
+npm install jspdf
+npm install jspdf-autotable
+npm install @types/jspdf-autotable --save-dev
+
+# Run this command:
+npm install papaparse @types/papaparse xlsx nodemailer @types/nodemailer jspdf jspdf-autotable @types/jspdf-autotable
